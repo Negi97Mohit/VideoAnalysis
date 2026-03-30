@@ -1,0 +1,12 @@
+# Downloaded videos
+tmp_videos/
+# Analysis outputs
+output/
+# Virtual environment
+.venv/
+# Environment variables
+.env
+video_analysis_agent/.env
+# Python
+__pycache__/
+*.pyc
